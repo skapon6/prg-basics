@@ -1,0 +1,27 @@
+test_p1 (__main__.Test) ... ok
+test_p10 (__main__.Test) ... ok
+test_p2 (__main__.Test) ... ok
+test_p3 (__main__.Test) ... ok
+test_p4 (__main__.Test) ... FAIL
+test_p5 (__main__.Test) ... ok
+test_p6 (__main__.Test) ... ok
+test_p7 (__main__.Test) ... ok
+test_p8 (__main__.Test) ... ok
+test_p9 (__main__.Test) ... ok
+
+======================================================================
+FAIL: test_p4 (__main__.Test)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/kacperles/Library/CloudStorage/GoogleDrive-kacperles06@gmail.com/Mój dysk/Studia/Semestr 1/Podstawy programowania/prg-basics/06-Test1/prgtest1-ZIISS1-1111.py", line 31, in test_p4
+    self.assertEqual(p4.f(3),"123")
+AssertionError: '0123' != '123'
+- 0123
+? -
++ 123
+
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.004s
+
+FAILED (failures=1)
